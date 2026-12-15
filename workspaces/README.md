@@ -12,15 +12,23 @@ layout Yeedu's workspace export produces:
 Cell outputs were stripped on export. Notebooks that read a database take the
 password from an environment variable; no credentials are stored here.
 
-| Folder | Notebooks |
-|---|---|
-| `demo_workspace` | 25 (the enabled ones; 86 more are disabled) |
-| `ins_claims` | 6 |
-| `mcp` | 3 |
-| `pharma_safety` | 6 |
-| `nbfc` | 6 |
-| `ecommerce` | 1 |
-| `medallion_tpcds` | 9 |
+Each folder has its own README covering what every notebook does, the
+tables it reads and writes, how to run it, and where its input data comes
+from.
+
+| Folder | Notebooks | What it is |
+|---|---|---|
+| [`demo_workspace`](demo_workspace/README.md) | 25 (the enabled ones; 86 more are disabled) | The shared demo workspace: industry summaries, benchmarks, ML and platform-feature demos |
+| [`ins_claims`](ins_claims/README.md) | 6 | Insurance claims medallion pipeline over a Postgres source |
+| [`pharma_safety`](pharma_safety/README.md) | 6 | Pharmacovigilance medallion pipeline over a Postgres source |
+| [`nbfc`](nbfc/README.md) | 6, plus 2 job scripts | NBFC lending medallion pipeline over a Postgres source |
+| [`medallion_tpcds`](medallion_tpcds/README.md) | 9 | TPC-DS retail medallion demo |
+| [`mcp`](mcp/README.md) | 3 | Scratch workspace: a synthetic e-commerce data generator, an NYC taxi explorer and two taxi query jobs |
+| [`ecommerce`](ecommerce/README.md) | 1 | One empty notebook; the workspace's scripts are not exported |
+
+A Yeedu export carries notebooks and job configs, not other workspace files.
+The one exception added by hand is `nbfc/pipelines/nbfc/`, whose two Python
+scripts are the source of the `nbfc` jobs.
 
 `demo_workspace` was exported differently. Yeedu's whole-workspace export
 fails on it because the workspace's own clone of this repo has an invalid
