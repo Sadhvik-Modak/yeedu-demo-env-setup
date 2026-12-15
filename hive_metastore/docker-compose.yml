@@ -1,6 +1,7 @@
 services:
   postgres:
     image: postgres:16
+    restart: unless-stopped
     environment:
       POSTGRES_DB: ${POSTGRES_DB}
       POSTGRES_USER: ${POSTGRES_USER}
@@ -16,7 +17,8 @@ services:
       retries: 10
 
   minio:
-    image: minio/minio:latest
+    image: registry.yeedu.io:5043/yeedu_minio:v1.0.0  # same image ID as the old minio/minio:latest; MinIO no longer publishes to Docker Hub
+    restart: unless-stopped
     command: server /data --console-address ":9001"
     environment:
       MINIO_ROOT_USER: ${MINIO_ROOT_USER}
@@ -34,7 +36,7 @@ services:
 
   # One-shot: creates the "warehouse" bucket Hive writes tables into, then exits.
   minio-init:
-    image: minio/mc:latest
+    image: registry.yeedu.io:5043/yeedu_minio:v1.0.0  # ships mc
     depends_on:
       minio:
         condition: service_healthy
@@ -49,6 +51,7 @@ services:
 
   metastore:
     build: .
+    restart: unless-stopped
     depends_on:
       postgres:
         condition: service_healthy
@@ -75,6 +78,7 @@ services:
 
   hiveserver2:
     build: .
+    restart: unless-stopped
     depends_on:
       metastore:
         condition: service_healthy
