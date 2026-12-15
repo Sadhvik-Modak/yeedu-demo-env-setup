@@ -353,10 +353,12 @@ None of the 25 notebooks reads an environment variable, a widget or a secret.
 - **`lakehouse_sql_analytics.ipynb` hard-codes its environment:** the bucket
   path `s3://yeedu-bucket/test/...`, the `qa_demo` catalog, and the reference
   date `2025-05-01` used for churn and recency.
-- **The connectors catalog uses fake hostnames by design.** Its intro markdown
-  is written for one named prospect's Databricks migration question, and the
-  S3 placeholder endpoint uses that prospect's domain. Review it before showing
-  it to other audiences.
+- **The connectors catalog uses fake hostnames by design.** Endpoints, account
+  names and buckets are placeholders such as `s3.example.internal`,
+  `examplelake` and `gs://example-landing/`. Its intro frames the catalog as a
+  sovereign-cloud provider's Databricks migration question. This copy differs
+  from the one on demo.yeedu.io only in that wording and those placeholder
+  names.
 - **Magic-commands tour:**
   - `%env` with no arguments prints the kernel's whole environment. Check what
     it shows before running it in front of an audience.
