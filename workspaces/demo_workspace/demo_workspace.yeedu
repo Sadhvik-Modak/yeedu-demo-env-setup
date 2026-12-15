@@ -1,0 +1,588 @@
+{
+    "jobs": [],
+    "notebooks": [
+        {
+            "name": "00_pyspark_connectors_catalog",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/00_pyspark_connectors_catalog.ipynb",
+            "conf": null,
+            "packages": null,
+            "jars": null,
+            "files": null,
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "NYC_Taxi_Analytics",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "SQL"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/NYC_Taxi_Analytics.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "ai_code_generator",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-l",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/ai_code.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "breast_cancer_analysis",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-l",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/breast_cancer_analysis.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "crop_yield_trend_summary",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/crop_yield_trend_summary.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "crop_yield_trend_summary_sql",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/crop_yield_trend_summary_sql.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "customer_churn_analysis",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "s_aws_yeedu_unity",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/customer-churn-analysis.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "customer_rfm_segmentation",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/customer_rfm_segmentation.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "customer_rfm_segmentation_sql",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/customer_rfm_segmentation_sql.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "drug_safety_signal_summary",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/drug_safety_signal_summary.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "drug_safety_signal_summary_sql",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/drug_safety_signal_summary_sql.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "fraud_risk_summary",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/fraud_risk_summary.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "fraud_risk_summary_sql",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/fraud_risk_summary_sql.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "lakehouse_sql_analytics",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "SQL"
+            },
+            "cluster_info": {
+                "cluster_name": "s_aws_yeedu_unity",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/lakehouse_sql_analytics.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "magic_commands_notebook",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "s_azure_yeedu",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/demo_notebook_scripts/magic_commands_notebook_sample.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "nlp_notebook",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-l",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/natural-language-processing-nlp-for-beginners.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "portfolio_summary_dashboard_visualizations",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/visualization/portfolio_summary_dashboard.ipynb",
+            "conf": [
+                "spark.yeedu.turbo.debug=false"
+            ],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": true
+        },
+        {
+            "name": "readmission_risk_summary",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-l",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/readmission_risk_summary.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "readmission_risk_summary_sql",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/readmission_risk_summary_sql.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "retail_sales_analysis",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Scala"
+            },
+            "cluster_info": {
+                "cluster_name": "s_aws_yeedu_unity",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/retail_sales_analysis.ipynb",
+            "conf": [],
+            "packages": null,
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "taxi_data_benchmark",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "SQL"
+            },
+            "cluster_info": {
+                "cluster_name": "large_turbo_catalog_cluster",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/taxi_data_benchmark.ipynb",
+            "conf": [
+                "spark.yeedu.turbo.progressbar.enabled=false",
+                " spark.yeedu.turbo.debug=false"
+            ],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": true
+        },
+        {
+            "name": "taxi_data_benchmark_clone",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "SQL"
+            },
+            "cluster_info": {
+                "cluster_name": "large_turbo_catalog_cluster",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/taxi_data_benchmark_clone.ipynb",
+            "conf": [
+                "spark.yeedu.turbo.progressbar.enabled=false",
+                " spark.yeedu.turbo.debug= false"
+            ],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "trial_pipeline_health_summary",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/trial_pipeline_health_summary.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "trial_pipeline_health_summary_sql",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/yeedu-demo-env-setup/notebooks/data-transformation/trial_pipeline_health_summary_sql.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        },
+        {
+            "name": "weather-classification",
+            "spark_job_type": {
+                "job_type": "NOTEBOOK",
+                "language": "Python3"
+            },
+            "cluster_info": {
+                "cluster_name": "onprem-s",
+                "cluster_type": "YEEDU"
+            },
+            "notebook_file_path": "/notebooks/weather-classification.ipynb",
+            "conf": [],
+            "packages": [],
+            "jars": [],
+            "files": [],
+            "driver_memory": null,
+            "executor_memory": null,
+            "driver_cores": null,
+            "total_executor_cores": null,
+            "executor_cores": null,
+            "num_executors": null,
+            "should_append_params": false
+        }
+    ]
+}

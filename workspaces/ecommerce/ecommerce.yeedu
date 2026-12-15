@@ -1,0 +1,25 @@
+{
+  "jobs": [],
+  "notebooks": [
+    {
+      "name": "ai_demo",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": null,
+      "notebook_file_path": "/notebooks/ai_demo.ipynb",
+      "conf": [],
+      "packages": [],
+      "jars": [],
+      "files": [],
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    }
+  ]
+}

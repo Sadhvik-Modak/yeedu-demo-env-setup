@@ -1,0 +1,143 @@
+{
+  "jobs": [],
+  "notebooks": [
+    {
+      "name": "cf_01_bronze",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/pipelines/insurance/notebooks/cf_01_bronze.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "cf_02_silver",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/pipelines/insurance/notebooks/cf_02_silver.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "cf_03_gold",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/pipelines/insurance/notebooks/cf_03_gold.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "cf_04_validate",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/pipelines/insurance/notebooks/cf_04_validate.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "cf_05_dashboard",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/pipelines/insurance/notebooks/cf_05_dashboard.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "cf_explore",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/pipelines/insurance/notebooks/cf_explore.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    }
+  ]
+}

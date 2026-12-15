@@ -1,0 +1,169 @@
+{
+  "jobs": [
+    {
+      "name": "mcp-runsql-probe",
+      "spark_job_type": {
+        "job_type": "SPARK_JOB",
+        "job_type_display_name": "Custom Code",
+        "language": "SQL",
+        "job_type_lang_display_name": "Spark SQL"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "max_concurrency": 0,
+      "files": null,
+      "properties_file": null,
+      "conf": null,
+      "packages": null,
+      "repositories": null,
+      "jars": null,
+      "archives": null,
+      "driver_memory": null,
+      "driver_java_options": null,
+      "driver_library_path": null,
+      "driver_class_path": null,
+      "executor_memory": null,
+      "principal": null,
+      "keytab": null,
+      "queue": null,
+      "job_class_name": null,
+      "job_command": null,
+      "job_arguments": null,
+      "job_rawScalaCode": "SELECT payment_type, count(*) AS trips FROM nyc_taxi.yellow_tripdata GROUP BY payment_type ORDER BY trips DESC\n",
+      "job_timeout_min": 10,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false,
+      "yeedu_functions_project_path": null,
+      "yeedu_functions_script_path": null,
+      "yeedu_functions_function_name": null,
+      "yeedu_functions_requirements": null,
+      "yeedu_functions_max_request_concurrency": null,
+      "yeedu_functions_request_timeout_sec": null,
+      "yeedu_functions_idle_timeout_sec": null,
+      "yeedu_functions_example_request_body": null
+    },
+    {
+      "name": "mcp-runsql-probe-scala",
+      "spark_job_type": {
+        "job_type": "SPARK_JOB",
+        "job_type_display_name": "Custom Code",
+        "language": "RAW_SCALA",
+        "job_type_lang_display_name": "Raw Scala"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "max_concurrency": 0,
+      "files": null,
+      "properties_file": null,
+      "conf": null,
+      "packages": null,
+      "repositories": null,
+      "jars": null,
+      "archives": null,
+      "driver_memory": null,
+      "driver_java_options": null,
+      "driver_library_path": null,
+      "driver_class_path": null,
+      "executor_memory": null,
+      "principal": null,
+      "keytab": null,
+      "queue": null,
+      "job_class_name": null,
+      "job_command": null,
+      "job_arguments": null,
+      "job_rawScalaCode": "val df = spark.sql(\"\"\"SELECT payment_type, count(*) AS trips FROM nyc_taxi.yellow_tripdata GROUP BY payment_type ORDER BY trips DESC\"\"\")\nprintln(\"YEEDU_SQL_RESULT_BEGIN\")\ndf.show(200, false)\nprintln(\"YEEDU_SQL_RESULT_END\")\n",
+      "job_timeout_min": 10,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false,
+      "yeedu_functions_project_path": null,
+      "yeedu_functions_script_path": null,
+      "yeedu_functions_function_name": null,
+      "yeedu_functions_requirements": null,
+      "yeedu_functions_max_request_concurrency": null,
+      "yeedu_functions_request_timeout_sec": null,
+      "yeedu_functions_idle_timeout_sec": null,
+      "yeedu_functions_example_request_body": null
+    }
+  ],
+  "notebooks": [
+    {
+      "name": "mcp_notebook",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/notebooks/mcp_notebook.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "dummy_data_generator",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/notebooks/dummy_data_generator.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    },
+    {
+      "name": "nyc_taxi_explorer",
+      "spark_job_type": {
+        "job_type": "NOTEBOOK",
+        "language": "Python3"
+      },
+      "cluster_info": {
+        "cluster_name": "onprem-s",
+        "cluster_type": "YEEDU"
+      },
+      "notebook_file_path": "/notebooks/nyc_taxi_explorer.ipynb",
+      "conf": null,
+      "packages": null,
+      "jars": null,
+      "files": null,
+      "driver_memory": null,
+      "executor_memory": null,
+      "driver_cores": null,
+      "total_executor_cores": null,
+      "executor_cores": null,
+      "num_executors": null,
+      "should_append_params": false
+    }
+  ]
+}

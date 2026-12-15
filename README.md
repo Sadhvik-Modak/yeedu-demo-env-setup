@@ -18,6 +18,9 @@ ready whenever needed, without hand-clicking through setup each time.
   storyline, an ingest notebook, and a business-metric transform notebook
   (DataFrame API + `%%sql` variant), plus `visualization/` (Plotly charts,
   including a genuinely live-polling pharmacovigilance signal monitor).
+- **[`workspaces/`](workspaces/README.md)** — a 2026-12-15 export of every
+  notebook in the 7 active demo.yeedu.io workspaces, one folder per
+  workspace, each with its `.yeedu` config.
 - **[`automation/`](automation/README.md)** — `provision.py`: clones this
   repo into a Yeedu workspace and registers everything above as real Yeedu
   resources (jobs + notebooks), idempotently, driven by the `yeedu` CLI.
